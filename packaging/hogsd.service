@@ -1,0 +1,16 @@
+[Unit]
+Description=Pre-Locked Zero-Allocation OOM Process-Map Drainer & Aggregator (hogsd)
+After=local-fs.target systemd-modules-load.service
+
+[Service]
+Type=simple
+ExecStartPre=/usr/sbin/modprobe hogs
+ExecStart=@SBINDIR@/hogsd
+OOMScoreAdjust=-1000
+LimitMEMLOCK=infinity
+LimitSTACK=262144
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

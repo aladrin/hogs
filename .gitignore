@@ -1,0 +1,16 @@
+.vagrant/
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+*.symvers
+*.order
+.tmp_versions/
+.cache.mk
+daemon/hogsd
+bench/oom-chaos-worker
+build-rpm/
+*.rpm
+*.tar.gz

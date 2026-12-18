@@ -1,0 +1,2 @@
+obj-m := hogs.o
+ccflags-y := -I$(M)/../include -I$(src)/../include -Wall -Wextra -Wno-unused-parameter -Wno-type-limits
