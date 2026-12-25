@@ -14,3 +14,5 @@ bench/oom-chaos-worker
 build-rpm/
 *.rpm
 *.tar.gz
+/doc/
+/docs/*.md
